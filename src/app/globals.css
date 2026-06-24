@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-booster-green: #009150;
+  --color-booster-blue: #003e8a;
+  --color-booster-blue-dark: #003a9b;
+  --color-booster-blue-nav: #005ab1;
+  --color-booster-blue-cta: #267ce5;
+  --color-booster-gray: #f7f7f7;
+  --color-booster-text: #030303;
+  --color-booster-text-muted: #13343b;
+  --color-booster-border: #e5e3e1;
+  --font-geist: var(--font-geist-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  color: var(--color-booster-text);
+  background: white;
+}
